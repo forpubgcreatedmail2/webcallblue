@@ -1,0 +1,58 @@
+{
+  "Satyam": {
+    "password": "$2b$10$2HoFl3iePnUbcjkbwsO/4Omo5Xotwd.wkNfgB0tuF67vvp09k0eK.",
+    "friends": [
+      "Satyammob"
+    ],
+    "requests": [
+      "9878987980"
+    ],
+    "name": "Satyam"
+  },
+  "shreya": {
+    "password": "$2b$10$kR8moYLzRwTnVeOk0dS2m.nFM42BCfZ2u5vn.cITDkPuIT3lSyFXm",
+    "friends": [
+      "Satyammob"
+    ],
+    "requests": [],
+    "name": "shreya"
+  },
+  "satyam2": {
+    "password": "$2b$10$tdRfgv8VIgdk86dVXPzTG.PbM6DMWizDe/o2/YL3MJbYGQEC90qOO",
+    "friends": [
+      "Satyammob"
+    ],
+    "requests": [
+      "Satyam"
+    ],
+    "name": "satyam2"
+  },
+  "Satyammob": {
+    "password": "$2b$10$TN/8WSjGHwWIEEpva/NOcejlHzvyJAOAVI2OMCrRSGy5IVdXmVJFW",
+    "friends": [
+      "shreya",
+      "satyam2",
+      "Satyam",
+      "9878987980",
+      "6392238543"
+    ],
+    "requests": [],
+    "name": "Satyammob"
+  },
+  "9878987980": {
+    "name": "shivam",
+    "password": "$2b$10$6UuhnUP9ckdZ3o/cgyxWuOPJaxGeHZq8r61nSMQ2o23m5ftgD0fZC",
+    "friends": [
+      "Satyammob"
+    ],
+    "requests": []
+  },
+  "6392238543": {
+    "name": "Shera",
+    "password": "$2b$10$j25DVYM/6jGzpsPqmEJPuuv8e0far9tAzddc6xM3MuxjwiL6l7jae",
+    "friends": [
+      "Satyammob"
+    ],
+    "requests": []
+  }
+}
